@@ -1,0 +1,4 @@
+{
+  // comment breaks strict json
+  "formatter": { "indentStyle": "space" }
+}
